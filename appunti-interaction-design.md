@@ -405,20 +405,51 @@ tipi:
     * antialiasing - aggiungere pixel per smussare linee curve o oblique
     * soluz apple: icone leggermente ruotate e + divertenti per icone utente e dritte x quelle di sistema
     * icone mobile più semplici
-    * contenuto: isomorfico, similitudine (taglia forbici), metaforico, arbitrario (X x chiudere)
+    * contenuto: isomorfico (stampante), similitudine (taglia forbici), metaforico, arbitrario (X x chiudere)
     * accompagnate da testo (anche in hover) per rendere meno ambigue
 * multimediali
-  * combinare media diversi per fruire meglio delle informazioni
+  * combinare media diversi per fruire meglio delle informazioni, sperimentate nell'e-learning
   * es. enciclopedia omnia con immagini cliccabili con testi o suoni e video (cuore, colosseo, pompei)
   * a volte tendono a essere frammentarie, studenti guardano o ascoltano il contenuto ma non leggono
   * si risolve il problema precedente con soluzioni complementari come quiz, scelte obbligate, appunti. ecc
 * VR
+  * since 70s idea di usare il calcolatore per generare simulazioni di realtà
+  * visore stereoscopico che simula effetto immersivo
+  * ci si sposta o interagisce con un joystick o altri input, a volte feedback sonori o aptici
+  * CAVE, TV3D, caschi o grandi display. Primi caschi (HMD head mounted device) scomodi e con motion sickness, ora sempre meglio e cheap
+  * Giochi spesso in prima (doom) o terza (lara croft) persona, anche simulaz auto/aereo
+  * Sale giochi immersive, utilizzi sociali come far provare cosa vuol dire barcon nel mediterraneo
+  * Simulazioni per chirurghi, per fini di insegnamento, utili a superare fobie
+  * Fisica simulata deve essere credibile. Grafica curata bene, interazione credibile
+  * corpo virtuale = parte dell'esperienza. mani e braccia rappresentate? tomato presence
 * web
+  * prime pagine testuali, studio di come l'informazione è presentata
+  * ora web avanzato con mille linguaggi e contenuti interattivi
+  * mobile ha rivoluzionato web
+  * molta cura nel web design, dilemma usabilità o attrattività?
+  * in una caricatura l'utente guarda le pagine come se viaggiasse a 90km/h
+  * spesso usata pubblicità con banner o video (riprendendo picadilly)
 * mobile
+  * rivoluzione della portabilità e connettività: dovunque informazioni, dovunque pubblicità, adattarsi a contesti molto diversi
+  * multimetro: tanti sensori: accelerometro, gyro, magnetom, fotocamera, luce, impronta, nfc...
+  * mercato delle App (ibeer, GoodGuide, QRcode...)
+  * wearable come fitness tracker
+  * sfide comuni: spazio limitato, interazione limitata (legge fitts, 44x44 o 7-10mm)
 * x elettrodomestici
+  * interfacce dette transitorie: destinate a un uso sporadico, breve e funzionale
+  * pochi pulsanti apprezzati spesso rispetto a schermi LCD avanzati, connessione all'app, ma a volte lo stato del sistema (es. tempo di ciclo di lavaggio residuo) è sconosciuto
 * vocale
+  * VUI: Alexa, fai questo!
+  * Evoluzione dei primi text-to-speech (sintesi vocale) e poi lo speech to text (dettatura)
+  * assistenza ipovedenti, risponditori telefonici
+  * dialogo diretto - pro e contro di parlare liberamente o fare comande chiuse (precisione/interazione)
+  * barge-in interrompere una VUI se si sa già
+  * traduzione simultanea, assistenti vocali con skill, giocattoli, ecc
+  * che voci? che attori? cm segnalare errori? cm presentare opzioni?
 * a penna
+  * penne digitali - scrivono su carta e memorizzano quanto scritto/inviano a usb
 * touch
+  * p.223
 * a gesti
 * aptiche
 * multimodali
