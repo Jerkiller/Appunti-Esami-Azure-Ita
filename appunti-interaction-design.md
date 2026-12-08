@@ -449,11 +449,27 @@ tipi:
 * a penna
   * penne digitali - scrivono su carta e memorizzano quanto scritto/inviano a usb
 * touch
-  * p.223
+  * single -> multi - il single ha solo tocco. x trascinamento o pinch, o altro serve multi
+  * interfacce vanno ripensate per il touch, es. scorrere un nastro, pile, carte
+  * tastiera difficle da gestire: modalità dwelling touch cioè tenendo premuto, predizione del testo, feedback tattili alla pressione
+  * gesture multi-dita difficile affordance, vanno imparati
 * a gesti
+  * gesti fatti con braccia e mani nell'aria sono una forma di comunicazione
+  * un sistema con telecamere può riconoscerli e interpretarli per vari motivi
+  * chirurghi in sala sterile possono interagire con le tomografie
+  * la sfida è comprendere inizio fine gesti, distinguere gesti involontari/casuali
+  * altri esempi: arbitri, LIS, italiani, theremin
 * aptiche
+  * interfacce basate su sensazioni vibro-tattili
+  * utili per attività fisiche come resistenza volante simracing, metodo di impugnatura violino per principianti
+  * snowboard x correzione postura, fitness tracker che vibrano
+  * incorporate in esoscheletri e abiti come right-trousers che danno sensazioni con bolle di aria
 * multimodali
+  * combinano più tipologie di interfaccia, a volte sia in Input che in Output comunemente vista e parlato
+  * Kinect superato ma molto usato al tempo, microfoni, telecamera e telecamera infrarossi x distanza
+  * è più naturale interagire così con un computer?
 * condivisibili
+  * p.231
 * tangibili
 * AR
 * indossabili
